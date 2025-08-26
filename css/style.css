@@ -139,3 +139,42 @@ img {
     filter: grayscale(100%);
     margin-bottom: 15px;
 }
+
+/* --- 모바일 최적화를 위한 반응형 디자인 코드 --- */
+@media (max-width: 768px) {
+    /* 화면 너비가 768px 이하일 때 아래 스타일을 적용 */
+
+    .newspaper-container {
+        /* 좌우 여백을 줄여서 더 넓게 보이도록 함 */
+        padding: 20px;
+    }
+
+    header h1 {
+        /* 모바일에서 제목이 너무 크지 않도록 글자 크기 조정 */
+        font-size: 48px;
+    }
+
+    main h2 {
+        /* 메인 기사 제목 크기 조정 */
+        font-size: 28px;
+    }
+
+    .row {
+        /* 가장 중요한 부분! 가로로 배치된 컬럼들을 세로로 쌓음 */
+        flex-direction: column;
+    }
+
+    .pull-quote {
+        /* 인용구의 좌우 여백을 줄임 */
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .column.text-focus {
+        /* 사설 컬럼의 좌우 테두리를 없애고 위아래 테두리로 변경 */
+        border-left: none;
+        border-right: none;
+        border-top: 1px solid #555;
+        border-bottom: 1px solid #555;
+    }
+}
